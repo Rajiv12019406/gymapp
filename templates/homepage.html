@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Home page</title>  
+    
+    <!-- <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}"> -->
+</head>
+<body>
+    <div class="auth-container">
+    <!-- <h2>Welcome to Gym Management App</h2> -->
+    <!-- <a href="/signup">Sign Up</a> | <a href="/login">Login</a> -->
+    </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FitLife Gym</title>
+  <link rel="stylesheet" href="static/homepage.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Gym Management App</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#trainers">Trainers</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="/signup" class="btn">Sign Up</a></li>
+          <li><a href="/login" class="btn btn-secondary">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Get Stronger. Live Healthier.</h2>
+      <p>Join FitLife Gym today and transform your fitness journey.</p>
+      <!-- <a href="/signup" class="btn btn-primary">Join Now</a> -->
+    </div>
+  </section>
+
+  <section id="about" class="container info-section">
+    <h3>About Us</h3>
+    <p>FitLife Gym offers world-class equipment, personal trainers, and fitness classes for every level.</p>
+  </section>
+
+  <section id="programs" class="container info-section">
+    <h3>Programs</h3>
+    <ul class="program-list">
+      <li>Strength Training</li>
+      <li>Cardio Workouts</li>
+      <li>Yoga & Pilates</li>
+      <li>Group Classes</li>
+    </ul>
+  </section>
+
+  <section id="trainers" class="container info-section">
+    <h3>Meet Our Trainers</h3>
+    <div class="trainer-cards">
+      <div class="trainer-card">
+        <img src="static/trainer1.jpg" alt="Trainer 1" />
+        <h4>John Doe</h4>
+        <p>Strength and Conditioning Coach</p>
+      </div>
+      <div class="trainer-card">
+        <img src="static/trainer2.jpg" alt="Trainer 2" />
+        <h4>Jane Smith</h4>
+        <p>Yoga Instructor</p>
+      </div>
+      <div class="trainer-card">
+        <img src="static/trainer3.jpg" alt="Trainer 3" />
+        <h4>Mark Wilson</h4>
+        <p>Personal Trainer</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="container info-section contact-section">
+    <h3>Contact Us</h3>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 FitLife Gym. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
